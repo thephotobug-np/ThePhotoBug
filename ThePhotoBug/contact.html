@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThePhotoBug.np | Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <a href="index.html" class="logo">ThePhotoBug.np</a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <h1>Contact Us</h1>
+            <p>Let's Bring Your Ideas to Life.</p>
+        </section>
+
+        <section class="contact-section">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+
+                <h2>Get in Touch</h2>
+
+                <p>We would love to hear from you.
+                Contact us to discuss your next project.</p>
+
+                <article class="contact-card">
+                    <h3>Email</h3>
+                    <p>Business email address</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Phone</h3>
+                    <p>Business phone number</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Location</h3>
+                    <p>Australia &amp; Nepal</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Social Media</h3>
+                    <p>Instagram | Facebook</p>
+                </article>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <label for="fullName">Full Name *</label>
+                    <input type="text"
+                           id="fullName"
+                           name="fullName"
+                           placeholder="Enter your full name"
+                           required>
+
+                    <label for="email">Email Address *</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="Enter your phone number">
+
+                    <label for="service">Select Service *</label>
+                    <select id="service" name="service" required>
+
+                        <option value="">Choose a service</option>
+                        <option>Event Photography</option>
+                        <option>Product Photography</option>
+                        <option>Videography</option>
+                        <option>Social Media Marketing</option>
+                        <option>Content Creation</option>
+                        <option>Digital Advertising</option>
+
+                    </select>
+
+                    <label for="message">Message *</label>
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                    <p class="privacy-note">
+                        
+                    </p>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                    <p id="formFeedback" role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ThePhotoBug.np. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

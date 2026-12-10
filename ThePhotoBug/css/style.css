@@ -1,0 +1,785 @@
+
+/* General Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header and Navigation */
+
+header {
+    background-color: #e5e5e5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #b45309;
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 500px;
+    background-color: #d9d9d9;
+    display: flex;
+    align-items: center;
+    padding: 60px 6%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #444444;
+    transform: translateY(-3px);
+}
+
+a:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
+
+/* Our Services Section */
+
+.services {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    background-color: #f0f0f0;
+    padding: 45px 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-card h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 16px;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Featured Work Section */
+
+.featured {
+    padding: 30px 5% 60px;
+    text-align: center;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.image-placeholder {
+    height: 250px;
+    background-color: #d9d9d9;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.image-placeholder:hover {
+    transform: scale(1.03);
+}
+
+/* Contact Section */
+
+.cta {
+    background-color: #e5e5e5;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.cta h2 {
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+/* Tablet Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 40px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .service-card {
+        padding: 30px 20px;
+    }
+}
+
+/* About Us Page */
+
+/* Page Banner */
+
+.page-banner {
+    background-color: #d9d9d9;
+    text-align: center;
+    padding: 65px 5%;
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 20px;
+}
+
+/* Our Story Section */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 70px 5%;
+}
+
+.photographer-placeholder {
+    background-color: #d9d9d9;
+    min-height: 400px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.story-content h2 {
+    margin-bottom: 20px;
+}
+
+.story-content p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Mission and Vision */
+
+.mission-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px 5% 60px;
+}
+
+.mission-card {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.mission-card h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    font-size: 17px;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Why Choose Us */
+
+.why-choose {
+    padding: 30px 5% 70px;
+    text-align: center;
+}
+
+/* About Us Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 36px;
+    }
+
+    .photographer-placeholder {
+        min-height: 300px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    .story-content p {
+        font-size: 16px;
+    }
+
+    .mission-card {
+        padding: 25px;
+    }
+
+    .photographer-placeholder {
+        min-height: 250px;
+    }
+}
+
+/* Services Page */
+
+.all-services {
+    padding: 60px 5%;
+}
+
+.all-services .service-grid {
+    row-gap: 35px;
+}
+
+.all-services .service-card {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 25px;
+}
+
+.all-services .service-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.all-services .service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.all-services .service-card .btn {
+    margin-top: auto;
+    background-color: #555555;
+    width: 80%;
+}
+
+.all-services .service-card .btn:hover {
+    background-color: #111111;
+}
+
+/* Services Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .all-services .service-card {
+        min-height: 280px;
+    }
+
+    .all-services .service-card h3 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .all-services {
+        padding: 40px 5%;
+    }
+
+    .all-services .service-card {
+        min-height: 250px;
+        padding: 30px 20px;
+    }
+
+    .all-services .service-card .btn {
+        width: 100%;
+    }
+}
+
+/* Portfolio Page */
+
+.gallery-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.gallery-intro {
+    font-size: 17px;
+    margin-bottom: 35px;
+    color: #555555;
+}
+
+.gallery-card {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-button {
+    display: block;
+    width: 100%;
+    border: none;
+    background-color: #d9d9d9;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.gallery-button img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-button:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-card figcaption {
+    padding: 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Interactive Image Viewer */
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 90%;
+    max-width: 1000px;
+    max-height: 90vh;
+    padding: 45px 20px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+}
+
+#lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+#lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+#lightbox-caption {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+#close-lightbox {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    font-size: 32px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: -3px;
+}
+
+/* Portfolio Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .gallery-button img {
+        height: 230px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .gallery-section {
+        padding: 40px 5%;
+    }
+
+    .gallery-button img {
+        height: 250px;
+    }
+
+    .gallery-card figcaption {
+        font-size: 16px;
+    }
+}
+
+/* Contact Us Page */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    padding: 60px 5%;
+}
+
+/* Contact Information */
+
+.contact-info h2 {
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    margin-bottom: 30px;
+}
+
+.contact-card {
+    background-color: #f0f0f0;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.contact-card p {
+    font-size: 16px;
+}
+
+/* Contact Form */
+
+.contact-form {
+    background-color: #f0f0f0;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+.contact-form h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #333333;
+    outline-offset: 2px;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.privacy-note {
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+/* Form Feedback */
+
+#formFeedback {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.success-message {
+    color: #16783c;
+}
+
+.error-message {
+    color: #b91c1c;
+}
+
+/* Contact Page Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .contact-section {
+        padding: 35px 5%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-form h2 {
+        font-size: 25px;
+    }
+}
+/* Homepage Hero Background */
+
+.hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.60),
+        rgba(0, 0, 0, 0.45)
+    ), url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+
+.hero .btn {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+.hero .btn:hover {
+    background-color: #dddddd;
+}
+
+/* Homepage Featured Work Images */
+
+.work-card {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.work-card img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.work-card h3 {
+    padding: 20px;
+    font-size: 18px;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* About Us Photographer Image */
+
+.photographer-photo {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.photographer-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
